@@ -1,5 +1,9 @@
-venv
-*.pyc
-.DS_Store
 .env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+reporte.pdf
+reporte.html
 MT/Funcionalidades.wmv
